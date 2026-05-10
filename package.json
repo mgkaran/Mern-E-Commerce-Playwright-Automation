@@ -1,7 +1,7 @@
 {
-  "name": "mern-ecommerce",
+  "name": "mern-ecommerce-playwright-automation",
   "version": "1.0.0",
-  "description": "**MERN Ecommerce** is a full-stack application designed to transform your online shopping experience. Built with the MERN stack (MongoDB, Express.js, React, Node.js), it leverages Redux Toolkit for efficient state management and Material UI for a sleek, user-friendly interface. This project offers a robust platform for both users and admins, packed with essential features for a seamless experience.",
+  "description": "Playwright E2E test suite for a MERN Ecommerce application using the Page Object Model pattern.",
   "main": "index.js",
   "directories": {
     "test": "tests"
@@ -16,16 +16,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/RishiBakshii/mern-ecommerce.git"
+    "url": "git+https://github.com/mgkaran/Mern-E-Commerce-Playwright-Automation.git"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": ["playwright", "e2e", "automation", "mern", "testing"],
+  "author": "mgkaran",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/RishiBakshii/mern-ecommerce/issues"
+    "url": "https://github.com/mgkaran/Mern-E-Commerce-Playwright-Automation/issues"
   },
-  "homepage": "https://github.com/RishiBakshii/mern-ecommerce#readme",
+  "homepage": "https://github.com/mgkaran/Mern-E-Commerce-Playwright-Automation#readme",
   "devDependencies": {
     "@playwright/test": "^1.59.1",
     "@types/node": "^25.6.0"
